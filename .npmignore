@@ -1,0 +1,14 @@
+test/
+tests/
+*.test.js
+*.spec.js
+.env
+.env.*
+.github/
+.vscode/
+.editorconfig
+.eslintrc*
+.prettierrc*
+coverage/
+node_modules/
+*.log

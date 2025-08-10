@@ -1,0 +1,39 @@
+{
+  "name": "@sarmkadan/env-config",
+  "version": "1.0.0",
+  "description": "Hierarchical config loader - .env files, environment variables, typed values, validation",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "homepage": "https://sarmkadan.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/env-config.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/env-config/issues"
+  },
+  "keywords": [
+    "config",
+    "env",
+    "dotenv",
+    "environment",
+    "settings",
+    "configuration",
+    "loader"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js"
+  }
+}
